@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    background-color: #F4F7FA;
+    color: #1E293B;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.clinical-canvas {
+  background-color: #F4F7FA;
+  background-image:
+    radial-gradient(ellipse 80% 420px at 50% -120px, rgba(231, 76, 60, 0.055), transparent 70%),
+    radial-gradient(circle at 100% 0%, rgba(15, 23, 42, 0.03), transparent 45%);
+}
+
+.clinical-surface {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+}

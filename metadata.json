@@ -1,0 +1,6 @@
+{
+  "name": "MediScan AI",
+  "description": "AI-powered healthcare app for medicine recognition, authenticity verification, symptom checking, and quantum-inspired optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
